@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+pydantic
+plotly
+google-genai
+cerebras_cloud_sdk
+groq
