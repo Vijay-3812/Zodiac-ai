@@ -62,7 +62,7 @@ immediate, multi-modal answer back:
 | Animation | Framer Motion | Page transitions, message animations |
 | Backend framework | FastAPI (Python) | Async, auto-generated OpenAPI docs |
 | Database | SQLite | Sample sales dataset — customers, products, orders, order_items |
-| AI providers | Cerebras · Groq · Gemini | Free-tier, automatic multi-provider fallback |
+| AI providers | Groq · Gemini | Free-tier, automatic fallback |
 | Validation | Pydantic | Request/response schema validation |
 
 ---
@@ -87,9 +87,8 @@ answer.
 │  Multi-Provider Fallback   │
 │         Router              │
 │                              │
-│  1. Cerebras (fastest)      │
-│  2. Groq (fast)              │
-│  3. Gemini (fallback)        │
+│  1. Groq (primary)           │
+│  2. Gemini (fallback)        │
 └────────────┬─────────────┘
              │
              ▼
@@ -109,8 +108,8 @@ get_schema execute_query generate_chart generate_flowchart explain_data
 If the active provider hits a free-tier rate limit, quota error, auth
 failure, or server error, the router automatically retries the same
 request on the next provider in the chain — the user never sees a failure
-unless all three are exhausted simultaneously. Only one provider key is
-required for the app to run; additional keys widen the safety margin.
+unless both providers are exhausted simultaneously. Only one provider key is
+required for the app to run; configuring both widens the safety margin.
 
 Every `/chat` response includes a `providers_used` field showing exactly
 which provider(s) answered that turn, and `/health` reports which
@@ -239,7 +238,7 @@ cd zodiac-ai
 
 # Backend
 cd backend
-pip install fastapi uvicorn plotly pandas python-multipart cerebras_cloud_sdk groq google-genai
+pip install fastapi uvicorn plotly pandas python-multipart groq google-genai
 cd ..
 
 # Frontend
@@ -252,12 +251,12 @@ Set at least one AI provider key (see [Environment Configuration Guide](#️-env
 
 **PowerShell:**
 ```powershell
-$env:CEREBRAS_API_KEY="your-key-here"
+$env:GROQ_API_KEY="your-key-here"
 ```
 
 **macOS/Linux:**
 ```bash
-export CEREBRAS_API_KEY="your-key-here"
+export GROQ_API_KEY="your-key-here"
 ```
 
 ### 3. Verify & Seed Database
@@ -288,14 +287,13 @@ detected, then open the frontend URL printed in Terminal 2.
 
 ## ⚙️ Environment Configuration Guide
 
-Zodiac AI needs **at least one** of the following. All three are free tier,
-no credit card required. Configuring more than one enables automatic
-fallback if a provider's quota runs out.
+Zodiac AI needs **at least one** of the following. Both are free tier,
+no credit card required. Configuring both enables automatic fallback if
+the primary provider's quota runs out.
 
 | Variable | Provider | Get a key |
 |---|---|---|
-| `CEREBRAS_API_KEY` | Cerebras (fastest, 1M tokens/day free) | [cloud.cerebras.ai](https://cloud.cerebras.ai) |
-| `GROQ_API_KEY` | Groq (fast, generous free tier) | [console.groq.com](https://console.groq.com) |
+| `GROQ_API_KEY` | Groq (primary, fast, generous free tier) | [console.groq.com](https://console.groq.com) |
 | `GEMINI_API_KEY` | Google Gemini (fallback) | [aistudio.google.com/apikey](https://aistudio.google.com/apikey) |
 
 Priority order (first configured key tried first) is set in
