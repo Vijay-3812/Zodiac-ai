@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-label="Zodiac ai system architecture">
+  <defs>
+    <pattern id="arch-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1d62ff" stroke-opacity="0.06" stroke-width="0.7"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="360" fill="#02050b"/>
+  <rect width="960" height="360" fill="url(#arch-grid)"/>
+  <rect x="0.5" y="0.5" width="959" height="359" fill="none" stroke="#152b53"/>
+  <text x="26" y="30" fill="#62a3ff" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="2.4">SYSTEM ARCHITECTURE / ZD—02</text>
+  <text x="934" y="30" text-anchor="end" fill="#6e8dc4" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="2">REST · SQLITE · LLM TOOLS</text>
+
+  
+    <g>
+      <rect x="40" y="78" width="250" height="82" fill="#071635"
+        stroke="#1d62ff" stroke-width="1.4"/>
+      <path d="M40 88V78H50 M280 160H290V150"
+        fill="none" stroke="#62a3ff" stroke-width="1" stroke-opacity="0.7"/>
+      <text x="58" y="108" fill="#edf4ff"
+        font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="500" letter-spacing="1.2">REACT + TYPESCRIPT</text>
+      <text x="58" y="130" fill="#8194b4" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">TanStack Router · Plotly · Mermaid</text>
+    </g>
+  
+    <g>
+      <rect x="40" y="226" width="250" height="82" fill="#050b16"
+        stroke="#1a3462" stroke-width="1"/>
+      <path d="M40 236V226H50 M280 308H290V298"
+        fill="none" stroke="#62a3ff" stroke-width="1" stroke-opacity="0.7"/>
+      <text x="58" y="256" fill="#cddcf7"
+        font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="500" letter-spacing="1.2">SALES DATASET</text>
+      <text x="58" y="278" fill="#8194b4" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">SQLite · data/sales.db</text>
+    </g>
+  
+    <g>
+      <rect x="355" y="152" width="250" height="82" fill="#071635"
+        stroke="#1d62ff" stroke-width="1.4"/>
+      <path d="M355 162V152H365 M595 234H605V224"
+        fill="none" stroke="#62a3ff" stroke-width="1" stroke-opacity="0.7"/>
+      <text x="373" y="182" fill="#edf4ff"
+        font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="500" letter-spacing="1.2">FASTAPI ENGINE</text>
+      <text x="373" y="204" fill="#8194b4" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">POST /chat · backend/main.py</text>
+    </g>
+  
+    <g>
+      <rect x="670" y="78" width="250" height="82" fill="#050b16"
+        stroke="#1a3462" stroke-width="1"/>
+      <path d="M670 88V78H680 M910 160H920V150"
+        fill="none" stroke="#62a3ff" stroke-width="1" stroke-opacity="0.7"/>
+      <text x="688" y="108" fill="#cddcf7"
+        font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="500" letter-spacing="1.2">LLM PROVIDERS</text>
+      <text x="688" y="130" fill="#8194b4" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">backend/providers.py</text>
+    </g>
+  
+    <g>
+      <rect x="670" y="226" width="250" height="82" fill="#050b16"
+        stroke="#1a3462" stroke-width="1"/>
+      <path d="M670 236V226H680 M910 308H920V298"
+        fill="none" stroke="#62a3ff" stroke-width="1" stroke-opacity="0.7"/>
+      <text x="688" y="256" fill="#cddcf7"
+        font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="500" letter-spacing="1.2">AGENT TOOLS</text>
+      <text x="688" y="278" fill="#8194b4" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">schema · query · chart · diagram</text>
+    </g>
+
+  
+    <path d="M290 119 H322 V178 H355" fill="none" stroke="#1d62ff" stroke-width="1.2" stroke-dasharray="5 4"/>
+    <circle cx="355" cy="178" r="3" fill="#62a3ff"/>
+    <text x="322" y="109" text-anchor="middle" fill="#7d9dd4" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.4">REST / JSON</text>
+  
+    <path d="M355 208 H322 V267 H290" fill="none" stroke="#1d62ff" stroke-width="1.2" stroke-dasharray="5 4"/>
+    <circle cx="290" cy="267" r="3" fill="#62a3ff"/>
+    <text x="322" y="257" text-anchor="middle" fill="#7d9dd4" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.4">SQL</text>
+  
+    <path d="M605 178 H638 V119 H670" fill="none" stroke="#1d62ff" stroke-width="1.2" stroke-dasharray="5 4"/>
+    <circle cx="670" cy="119" r="3" fill="#62a3ff"/>
+    <text x="638" y="109" text-anchor="middle" fill="#7d9dd4" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.4">PLAN</text>
+  
+    <path d="M605 208 H638 V267 H670" fill="none" stroke="#1d62ff" stroke-width="1.2" stroke-dasharray="5 4"/>
+    <circle cx="670" cy="267" r="3" fill="#62a3ff"/>
+    <text x="638" y="257" text-anchor="middle" fill="#7d9dd4" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.4">EXECUTE</text>
+  <text x="26" y="342" fill="#6e8dc4" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="2">ZODIAC  AI · CONVERSATIONAL ANALYTICS</text>
+</svg>
